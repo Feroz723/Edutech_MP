@@ -1,8 +1,6 @@
 # General
 .DS_Store
 *.log
-.env
-.env.*
 
 # Node
 node_modules/
@@ -21,3 +19,7 @@ frontend/build/
 .gemini/
 brain/
 tmp/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
